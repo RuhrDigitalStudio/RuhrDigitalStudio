@@ -14,6 +14,8 @@ Ein Foto hat keine GPS-Daten. Ein Strompreis ist besonders niedrig. Eine Rechnun
 
 Für eine einzelne Einheit nur die angegebene Aufgabenseite verteilen. Unten steht die Textfassung einschließlich einer Beschreibung der Zeichnung. Die Hinweise für Lehrkräfte folgen nach allen Aufgaben.
 
+**Für Smartphone-Treffs und die Erwachsenenbildung:** [Ein Foto für die Tauschbörse](Foto-teilen.md) ist eine eigenständige 15-Minuten-Übung mit Großdruck, Bildbeschreibung und einer Checkliste zum Mitnehmen. Sie funktioniert auch ohne eigenes Gerät.
+
 ## 01 · Was verrät ein Foto ohne GPS?
 
 **Medien & Privatsphäre · 15 Minuten**
