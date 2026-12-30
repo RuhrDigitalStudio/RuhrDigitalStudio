@@ -42,6 +42,12 @@ input is never presented as clean.
 | [SmartStromVergleich – electricity prices](https://smartstromvergleich.de/strompreis-live/) | Explore day-ahead prices and see how they differ from household electricity costs. |
 | [DepotSieger – cost comparison](https://depotsieger.com/kostencheck/) | Estimate annual brokerage fees for your mix of trades and recurring investments. |
 
+## For the classroom
+
+[Three printable exercises in German](praxis/README.md) cover what a photo reveals,
+how electricity use affects cost and how to read an invoice. Each includes a worked
+example or discussion guide. No account or internet connection is needed in class.
+
 ## Contact
 
 The best starting point is [ruhrdigital-studio.de](https://ruhrdigital-studio.de/).
