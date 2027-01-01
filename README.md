@@ -33,16 +33,22 @@ Project documentation states capability and safety boundaries explicitly. A
 finding is evidence to investigate, not a malware verdict, and unsupported
 input is never presented as clean.
 
-## Our browser tools (in German)
+## Our browser tools
+
+Inklino Photo Check is available in English and German. The other tools use German.
 
 | Tool | What you can do |
 | --- | --- |
-| [Inklino – Foto-Check](https://inklino.de/foto-check) | Cover sensitive details in a photo and export a separate JPEG in your browser. |
+| Inklino Photo Check · [English](https://inklino.de/en/redact-photo) / [Deutsch](https://inklino.de/foto-check) | Cover private details in a photo and export a separate JPEG in your browser. |
 | [XRechnungsHelfer – XML viewer](https://xrechnungshelfer.de/xrechnung-oeffnen/) | Read a UBL or CII invoice without uploading it. This is a viewer, not a validator. |
 | [SmartStromVergleich – electricity prices](https://smartstromvergleich.de/strompreis-live/) | Explore day-ahead prices and see how they differ from household electricity costs. |
 | [DepotSieger – cost comparison](https://depotsieger.com/kostencheck/) | Estimate annual brokerage fees for your mix of trades and recurring investments. |
 
 ## For the classroom
+
+[A lamp for the neighbourhood swap](praxis/Photo-sharing.md) is a 15-minute
+activity in English. Use a fictional picture to decide what to hide before
+sharing it. The two-page handout includes a worked example and a paper-only option.
 
 [Three printable exercises in German](praxis/README.md) cover what a photo reveals,
 how electricity use affects cost and how to read an invoice. Each includes a worked
